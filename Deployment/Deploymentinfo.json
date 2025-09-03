@@ -1,0 +1,10 @@
+{
+  "contractName": "Flemecoin",
+  "symbol": "FLEME",
+  "network": "Flare Mainnet",
+  "chainId": 14,
+  "deployer": "0x46B3d0b20821271362b733db10995dac08732716",
+  "contractAddress": "0x07246FA3c19E5d265AFd8CAfFD64396B22E6582A",
+  "transactionHash": "0x5f3995a8d2318de7794ee3ae8ea3f1f9fccc48612def2ef66e4421f40ceee2d1",
+  "transactionURL": "https://flare-explorer.flare.network/tx/0x5f3995a8d2318de7794ee3ae8ea3f1f9fccc48612def2ef66e4421f40ceee2d1"
+}

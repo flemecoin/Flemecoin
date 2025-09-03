@@ -1,0 +1,29 @@
+{
+  "contractName": "Flemecoin",
+  "symbol": "FLEME",
+  "description": "Flemecoin is a safety focused memecoin deployed on the Flare Network. It is built for transparency, immutability, and long-term sustainability. Operated by Fleme Labs, LLC.",
+  "network": "Flare Mainnet",
+  "chainId": 14,
+  "deployer": "0x46B3d0b20821271362b733db10995dac08732716",
+  "contractAddress": "0x07246FA3c19E5d265AFd8CAfFD64396B22E6582A",
+  "transactionHash": "0x5f3995a8d2318de7794ee3ae8ea3f1f9fccc48612def2ef66e4421f40ceee2d1",
+  "transactionURL": "https://flare-explorer.flare.network/tx/0x5f3995a8d2318de7794ee3ae8ea3f1f9fccc48612def2ef66e4421f40ceee2d1",
+  "blockNumber": 47008676,
+  "timestamp": "2025-09-02T15:25:25-04:00",
+  "maxSupply": "1000000000",
+  "decimals": 18,
+  "compilerVersion": "0.8.30",
+  "openzeppelinVersion": "5.x",
+  "optimization": true,
+  "optimizationRuns": 200,
+  "image": "https://ipfs.io/ipfs/bafkreihjfds26wwplrqn4fgunbabggugk4qjz2dp3hdircnxggrojzxnii",
+  "license": "MIT",
+  "tokenStandard": "ERC20",
+  "links": {
+    "website": "https://flemecoin.com",
+    "twitter": "https://x.com/flemecoin",
+	"YouTube": "https://www.youtube.com/@Flemecoin",
+    "github": "https://github.com/flemecoin/Flemecoin",
+    "telegram": "https://t.me/+sRwiDGZix2MzNTkx"
+  }
+}
